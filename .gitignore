@@ -1,0 +1,37 @@
+.env
+.env.*
+!.env.example
+.venv/
+.venv312/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local/editor files
+.vscode/
+.idea/
+*.log
+
+# Large or resumable runtime artifacts
+outputs/*.partial.json
+outputs/chroma/
+
+# Keep final lab deliverables trackable if needed.
+!outputs/
+!outputs/report.md
+!outputs/knowledge_graph.png
+!outputs/knowledge_graph.graphml
+!outputs/benchmark_results.csv
+!outputs/benchmark_summary.csv
+!outputs/indexing_metrics.json
+!outputs/query_metrics.json
+!outputs/raw_triples.json
+!outputs/normalized_triples.json
+!outputs/extraction_metrics.json
+!outputs/graph_metrics.json

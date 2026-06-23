@@ -1,0 +1,20 @@
+{
+  "flat_rag": {
+    "question_count": 20,
+    "average_elapsed_seconds": 3.8944,
+    "median_elapsed_seconds": 3.7443,
+    "total_input_tokens": 149634,
+    "total_output_tokens": 542,
+    "total_tokens": 150176,
+    "accuracy": 0.55
+  },
+  "graph_rag": {
+    "question_count": 20,
+    "average_elapsed_seconds": 1.2947,
+    "median_elapsed_seconds": 1.3594,
+    "total_input_tokens": 35787,
+    "total_output_tokens": 437,
+    "total_tokens": 36224,
+    "accuracy": 0.55
+  }
+}

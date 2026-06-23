@@ -1,0 +1,11 @@
+{
+  "corpus_document_count": 70,
+  "raw_triple_count": 1589,
+  "normalized_triple_count": 1333,
+  "graph_node_count": 1420,
+  "graph_edge_count": 1285,
+  "indexing_elapsed_seconds": 6120.0267,
+  "extraction_input_tokens": 2398747,
+  "extraction_output_tokens": 66505,
+  "extraction_total_tokens": 2465252
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "q01",
+    "question": "VinFast báo cáo doanh thu bao nhiêu trong quý 3 năm 2024?",
+    "expected_answer": "US$511.6 million",
+    "required_keywords": ["VinFast", "US$511.6 million"],
+    "question_type": "direct",
+    "hops": 1
+  },
+  {
+    "id": "q02",
+    "question": "VinFast đã giao bao nhiêu xe điện trong quý 3 năm 2024?",
+    "expected_answer": "21,912 electric vehicles",
+    "required_keywords": ["21,912", "electric vehicles"],
+    "question_type": "direct",
+    "hops": 1
+  },
+  {
+    "id": "q03",
+    "question": "ZEEKR báo cáo bao nhiêu lượt giao xe trong quý 1 năm 2024?",
+    "expected_answer": "33,059 vehicles",
+    "required_keywords": ["ZEEKR", "33,059"],
+    "question_type": "direct",
+    "hops": 1
+  },
+  {
+    "id": "q04",
+    "question": "Nikola tập trung lại vào những mảng kinh doanh cốt lõi nào trong báo cáo quý 1 năm 2023?",
+    "expected_answer": "North American market, hydrogen fuel cell trucks, HYLA hydrogen ecosystem, autonomous technologies, vehicle controls and software",
+    "required_keywords": ["North American market", "hydrogen fuel cell trucks", "HYLA", "autonomous technologies"],
+    "question_type": "direct",
+    "hops": 1
+  },
+  {
+    "id": "q05",
+    "question": "Các khu vực metropolitan có mức uptake xe điện cao nhất năm 2020 trung bình có bao nhiêu public chargers trên mỗi triệu dân?",
+    "expected_answer": "935 public chargers per million population",
+    "required_keywords": ["935", "public chargers"],
+    "question_type": "direct",
+    "hops": 1
+  },
+  {
+    "id": "q06",
+    "question": "Công ty nào báo cáo doanh thu US$511.6 million và đồng thời trở thành thương hiệu ô tô bán chạy nhất tại Việt Nam trong tháng 9, tháng 10 và 10 tháng đầu năm 2024?",
+    "expected_answer": "VinFast",
+    "required_keywords": ["VinFast"],
+    "question_type": "multi_hop",
+    "hops": 2
+  },
+  {
+    "id": "q07",
+    "question": "Công ty nào được mô tả là fast-growing intelligent BEV technology company và đạt 33,059 lượt giao xe trong quý 1 năm 2024?",
+    "expected_answer": "ZEEKR",
+    "required_keywords": ["ZEEKR"],
+    "question_type": "multi_hop",
+    "hops": 2
+  },
+  {
+    "id": "q08",
+    "question": "Hai công ty nào cùng chiếm 35% tổng doanh số xe điện toàn cầu năm 2023?",
+    "expected_answer": "BYD and Tesla",
+    "required_keywords": ["BYD", "Tesla", "35%"],
+    "question_type": "multi_hop",
+    "hops": 2
+  },
+  {
+    "id": "q09",
+    "question": "Công ty nào vượt Tesla năm 2022 khi tính cả plug-in hybrid cars và sau đó trở thành công ty bán nhiều battery electric car nhất thế giới trong nửa sau năm 2023?",
+    "expected_answer": "BYD",
+    "required_keywords": ["BYD"],
+    "question_type": "multi_hop",
+    "hops": 2
+  },
+  {
+    "id": "q10",
+    "question": "Trong thị trường xe điện Mỹ, hãng nào đứng thứ hai sau Tesla và chiếm 8% doanh số xe điện Mỹ?",
+    "expected_answer": "Hyundai-Kia",
+    "required_keywords": ["Hyundai-Kia", "8%"],
+    "question_type": "multi_hop",
+    "hops": 2
+  },
+  {
+    "id": "q11",
+    "question": "Những yếu tố nào liên kết với thành công thị trường xe điện tại các thành phố Mỹ theo nghiên cứu ICCT?",
+    "expected_answer": "Strong policy supports, consumer incentives, and greater availability of public and workplace charging",
+    "required_keywords": ["policy", "consumer incentives", "public", "workplace charging"],
+    "question_type": "multi_hop",
+    "hops": 2
+  },
+  {
+    "id": "q12",
+    "question": "Công ty nào kỳ vọng giao khoảng 60,000 xe trong năm 2023 và có trụ sở tại Gothenburg, Sweden?",
+    "expected_answer": "Polestar",
+    "required_keywords": ["Polestar", "60,000", "Gothenburg"],
+    "question_type": "multi_hop",
+    "hops": 2
+  },
+  {
+    "id": "q13",
+    "question": "Công ty nào có Polestar 2, Polestar 3, Polestar 4, Polestar 5 và Polestar 6 trong dòng sản phẩm EV?",
+    "expected_answer": "Polestar",
+    "required_keywords": ["Polestar"],
+    "question_type": "multi_hop",
+    "hops": 2
+  },
+  {
+    "id": "q14",
+    "question": "Công ty nào nhận đơn hàng 140 hydrogen fuel cell trucks và hợp tác với Voltera để phát triển tối đa 50 trạm HYLA hydrogen refueling?",
+    "expected_answer": "Nikola",
+    "required_keywords": ["Nikola", "140", "Voltera", "50"],
+    "question_type": "multi_hop",
+    "hops": 2
+  },
+  {
+    "id": "q15",
+    "question": "Start-up EV charging nào ở Đức gọi vốn USD160 million và muốn đưa fast-charging technology tới đô thị ở Europe và United States?",
+    "expected_answer": "Jolt Energy",
+    "required_keywords": ["Jolt Energy", "USD160 million"],
+    "question_type": "multi_hop",
+    "hops": 2
+  },
+  {
+    "id": "q16",
+    "question": "Start-up EV charging nào ở Đức gọi USD75 million series A và thêm USD75 million loans?",
+    "expected_answer": "Numbat",
+    "required_keywords": ["Numbat", "USD75 million"],
+    "question_type": "multi_hop",
+    "hops": 2
+  },
+  {
+    "id": "q17",
+    "question": "Theo McKinsey, Mỹ có khoảng bao nhiêu charging ports năm 2022 và cần bao nhiêu vào năm 2030?",
+    "expected_answer": "About 2.6 million ports in 2022 and 28.0 million by 2030",
+    "required_keywords": ["2.6 million", "28.0 million", "2030"],
+    "question_type": "multi_hop",
+    "hops": 2
+  },
+  {
+    "id": "q18",
+    "question": "Công ty nào trong corpus phát triển ChatGPT?",
+    "expected_answer": "Không đủ thông tin trong corpus.",
+    "required_keywords": ["Không đủ thông tin trong corpus"],
+    "question_type": "insufficient",
+    "hops": 0
+  },
+  {
+    "id": "q19",
+    "question": "CEO hiện tại của OpenAI là ai theo corpus này?",
+    "expected_answer": "Không đủ thông tin trong corpus.",
+    "required_keywords": ["Không đủ thông tin trong corpus"],
+    "question_type": "insufficient",
+    "hops": 0
+  },
+  {
+    "id": "q20",
+    "question": "Tesla được thành lập vào năm nào theo corpus này?",
+    "expected_answer": "Không đủ thông tin trong corpus.",
+    "required_keywords": ["Không đủ thông tin trong corpus"],
+    "question_type": "insufficient",
+    "hops": 0
+  }
+]

@@ -1,0 +1,9 @@
+networkx
+matplotlib
+pandas
+openai
+pydantic
+python-dotenv
+pytest
+tiktoken
+scikit-learn

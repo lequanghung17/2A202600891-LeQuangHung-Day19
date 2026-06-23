@@ -1,0 +1,3 @@
+﻿system,total_questions,correct_answers,accuracy,average_time_seconds,median_time_seconds,total_input_tokens,total_output_tokens,total_tokens,abstention_accuracy,multi_hop_accuracy,direct_accuracy
+flat,20,11,0.55,3.8944,3.7443,149634,542,150176,0.6667,0.5833,0.4
+graph,20,11,0.55,1.2947,1.3594,35787,437,36224,0.6667,0.6667,0.2
